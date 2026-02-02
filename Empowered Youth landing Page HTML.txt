@@ -1,0 +1,217 @@
+EMPOWERED YOUTH Luxury Landing Page: (html code)
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empowered Youth - Luxury Personal Brand</title>
+    <!-- Google Fonts: Playfair Display for headings (serif), Montserrat for body (sans-serif) -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        /* =======================
+           VARIABLES
+        ======================= */
+        :root {
+            --bg-color: #1a1a1a; /* Charcoal black background */
+            --accent-color: #d4af37; /* Soft gold */
+            --accent-hover: #b8860b; /* Darker gold */
+            --text-color: #ffffff; /* White text */
+            --secondary-text: #cccccc; /* Light gray for subtitles */
+            --heading-font: 'Playfair Display', serif;
+            --body-font: 'Montserrat', sans-serif;
+            --spacing-xl: 120px;
+            --spacing-lg: 80px;
+            --spacing-md: 40px;
+            --spacing-sm: 20px;
+        }
+
+        /* =======================
+           GLOBAL STYLES
+        ======================= */
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            font-family: var(--body-font);
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        h1,h2,h3,h4 { font-family: var(--heading-font); font-weight:700; }
+        h1 { font-size:3rem; margin-bottom: var(--spacing-sm); }
+        h2 { font-size:2.5rem; margin-bottom: var(--spacing-md); }
+        h4 { font-size:1.5rem; margin-bottom: 10px; }
+        p { font-size:1.1rem; color: var(--secondary-text); margin-bottom: var(--spacing-sm); }
+
+        /* =======================
+           BUTTONS
+        ======================= */
+        .btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background-color: var(--accent-color);
+            color: var(--bg-color);
+            font-weight:600;
+            border-radius:5px;
+            text-decoration:none;
+            transition: all 0.3s ease;
+            margin:10px;
+        }
+        .btn:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-3px);
+        }
+
+        /* =======================
+           SECTIONS
+        ======================= */
+        section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-left: var(--spacing-md);
+            padding-right: var(--spacing-md);
+            text-align: center;
+        }
+
+        /* HERO */
+        .hero {
+            padding: var(--spacing-xl) 0;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+        }
+        .hero p { font-size:1.2rem; margin-bottom: var(--spacing-md); }
+
+        /* VISION */
+        .vision { padding: var(--spacing-lg) 0; }
+
+        /* PRODUCTS */
+        .products { padding: var(--spacing-lg) 0; }
+        .product-cards {
+            display:flex; flex-wrap:wrap; justify-content:center; gap:var(--spacing-md);
+            margin-top: var(--spacing-md);
+        }
+        .card {
+            background-color: rgba(255,255,255,0.05);
+            border: 1px solid var(--accent-color);
+            border-radius: 12px;
+            padding: var(--spacing-md);
+            width: 250px;
+            transition: all 0.3s ease;
+        }
+        .card:hover { transform: translateY(-10px); box-shadow:0 0 20px rgba(212,175,55,0.3); }
+        .card h4 { color: var(--accent-color); }
+
+        /* QUOTES */
+        .quotes { padding: var(--spacing-lg) 0; }
+        .quote-cards {
+            display:flex; flex-wrap:wrap; justify-content:center; gap:var(--spacing-md);
+            margin-top: var(--spacing-md);
+        }
+
+        /* FOUNDER */
+        .founder { padding: var(--spacing-lg) 0; font-size:1.2rem; color: var(--secondary-text); }
+        .founder p { margin-bottom:10px; }
+
+        /* CTA */
+        .cta { padding: var(--spacing-lg) 0; }
+        .cta-buttons { display:flex; justify-content:center; flex-wrap:wrap; gap:var(--spacing-sm); }
+
+        /* =======================
+           ANIMATIONS
+        ======================= */
+        .fade-in { opacity:0; transform:translateY(30px); transition: all 0.6s ease; }
+        .fade-in.visible { opacity:1; transform:translateY(0); }
+
+        /* =======================
+           RESPONSIVE
+        ======================= */
+        @media(max-width:768px){
+            h1{font-size:2.5rem;}
+            h2{font-size:2rem;}
+            .card{width:100%; max-width:300px;}
+            .hero{padding: var(--spacing-lg) 0;}
+            section{padding-left: var(--spacing-sm); padding-right: var(--spacing-sm);}
+        }
+        @media(max-width:480px){
+            h1{font-size:2rem;}
+            .btn{padding:12px 25px; font-size:0.9rem;}
+        }
+    </style>
+</head>
+<body>
+    <!-- HERO -->
+    <section class="hero fade-in" id="hero">
+        <h1>Unlock Your Mindset: Discipline, Focus & Financial Mastery</h1>
+        <p>Empower your journey with timeless wisdom, mindset shifts, and strategic thinking.</p>
+        <a href="https://instagram.com/empoweredyouth" target="_blank" class="btn">Join Community</a>
+        <a href="#" class="btn">Explore Products</a>
+    </section>
+
+    <!-- VISION -->
+    <section class="vision fade-in" id="vision">
+        <h2>Our Vision</h2>
+        <p>Empowered Youth cultivates disciplined minds and financial awareness, guiding individuals from average thinking to extraordinary success through mindset transformation and practical knowledge.</p>
+    </section>
+
+    <!-- DIGITAL PRODUCTS -->
+    <section class="products fade-in" id="products">
+        <h2>Mindset Library</h2>
+        <div class="product-cards">
+            <div class="card"><h4>Mindset Reset</h4></div>
+            <div class="card"><h4>Discipline</h4></div>
+            <div class="card"><h4>Focus</h4></div>
+            <div class="card"><h4>Confidence</h4></div>
+            <div class="card"><h4>Overthinking</h4></div>
+            <div class="card"><h4>Middle-Class Mental Traps</h4></div>
+            <div class="card"><h4>Psychology of Money</h4></div>
+            <div class="card"><h4>Why Most People Stay Average</h4></div>
+            <div class="card"><h4>Business Thinking for Beginners</h4></div>
+            <div class="card"><h4>Business Basics for Broke Minds</h4></div>
+            <div class="card"><h4>Digital Income Thinking</h4></div>
+        </div>
+        <a href="#" class="btn">Explore Knowledge Vault</a>
+    </section>
+
+    <!-- LUXURY QUOTE CARDS -->
+    <section class="quotes fade-in" id="quotes">
+        <h2>Luxury Quote Cards</h2>
+        <p>Minimal mindset reminders for disciplined minds</p>
+        <div class="quote-cards">
+            <div class="card"><h4>Dark Mindset Pack</h4></div>
+            <div class="card"><h4>Discipline Pack</h4></div>
+            <div class="card"><h4>Money Psychology Quotes</h4></div>
+            <div class="card"><h4>Anti-Average Thinking</h4></div>
+        </div>
+        <a href="#" class="btn">View Collections</a>
+    </section>
+
+    <!-- FOUNDER -->
+    <section class="founder fade-in" id="founder">
+        <p><strong>Faakhir</strong></p>
+        <p>Founder of Empowered Youth</p>
+        <p>Building disciplined and financially aware minds</p>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta fade-in" id="cta">
+        <h2>Ready to Transform Your Mindset?</h2>
+        <p>Join a community of disciplined thinkers and unlock your potential.</p>
+        <div class="cta-buttons">
+            <a href="https://instagram.com/empoweredyouth" target="_blank" class="btn">Instagram</a>
+            <a href="#" class="btn">WhatsApp</a>
+            <a href="#" class="btn">Join Community</a>
+        </div>
+    </section>
+
+    <!-- JS for fade-in animations -->
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting){
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, {threshold:0.1});
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
